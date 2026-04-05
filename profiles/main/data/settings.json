@@ -1,0 +1,14 @@
+{
+    "window.commandCenter": true,
+    "explorer.confirmDelete": false,
+    "git.enableSmartCommit": true,
+    "git.confirmSync": false,
+    "files.autoSave": "onFocusChange",
+    "files.autoSaveWhenNoErrors": true,
+    "files.autoSaveWorkspaceFilesOnly": true,
+    "workbench.colorTheme": "Cursor Light",
+    "security.promptForLocalFileProtocolHandling": false,
+    "cursor.composer.usageSummaryDisplay": "always",
+    "cursor.composer.shouldChimeAfterChatFinishes": true,
+    "git.autofetch": true,
+}
